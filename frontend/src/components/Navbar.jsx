@@ -20,7 +20,7 @@ const Navbar = () => {
                         <Link to="/" className="flex flex-shrink-0 items-center justify-center p-2 rounded hover:bg-gray-50 group">
                             <FiFileText className="text-blue-600 h-8 w-8 group-hover:scale-110 transition-transform"/>
                             <span className="ml-2 text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600">
-                                PatentGen AI
+                                Quantum Drift
                             </span>
                         </Link>
                     </div>
