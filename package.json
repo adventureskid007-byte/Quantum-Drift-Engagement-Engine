@@ -1,5 +1,5 @@
 {
-  "name": "patentgen-ai-root",
+  "name": "quantum-drift-engagement-engine",
   "version": "1.0.0",
   "scripts": {
     "dev": "concurrently \"npm run dev --prefix frontend\" \"cd backend && .\\venv\\Scripts\\python.exe -m uvicorn main:app --reload --port 8000\"",
