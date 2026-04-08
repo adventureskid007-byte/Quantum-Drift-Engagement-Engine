@@ -10,18 +10,45 @@ Quantum Drift is a next-generation customer success platform designed to identif
 - **Multi-Channel Orchestration:** Deploy seamless interventions across email, in-app, and SMS.
 - **Predictive Analytics:** Get instant foresight into customer health and expected lifetime value.
 
-## 🔄 Engine Workflow
+## 🔄 Engine Architecture
 
 ```mermaid
 graph TD
-    A[User Event Stream] --> B[Behavioral Data Ingestion]
-    B --> C{Quantum Drift Analysis}
-    C -->|Normal| D[Maintain baseline engagement]
-    C -->|Drift Detected| E[AI Strategy Engine]
-    E --> F[Proactive Engagement Trigger]
-    F --> G[Multi-channel Delivery]
-    G --> H[Response Tracking]
-    H --> B
+    subgraph Ingestion["1. Intelligence Ingestion"]
+        A1[Product Usage] --> B[Data Mesh]
+        A2[CRM/Sales] --> B
+        A3[Support/Tickets] --> B
+    end
+
+    subgraph Detection["2. Quantum Drift Analysis"]
+        B --> C{Pattern Engine}
+        C -->|Normal| D[Baseline Health]
+        C -->|Anomalous| E["Drift Detected (Velocity/Impact)"]
+        E --> F[Quantum Risk Scoring]
+    end
+
+    subgraph Decision["3. AI Strategy Engine"]
+        F --> G{Decision Matrix}
+        G -->|At-Risk| H[Churn Mitigation Playbook]
+        G -->|Growth| I[Expansion Opportunity]
+        G -->|Passive| J[Value Realization]
+    end
+
+    subgraph Action["4. Proactive Execution"]
+        H --> K[Omnichannel Delivery]
+        I --> K
+        J --> K
+        K --> L[In-App Message]
+        K --> M[Personalized Email]
+        K --> N[Team Notification]
+    end
+
+    subgraph Feedback["5. Continuous Learning"]
+        L --> O[User Sentiment Buffer]
+        M --> O
+        O --> P[Model Self-Tuning]
+        P --> B
+    end
 ```
 
 ## 🛠️ Tech Stack

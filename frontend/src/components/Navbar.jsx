@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
-import { FiFileText, FiLogOut, FiUser } from 'react-icons/fi';
+import { FiFileText, FiLogOut, FiUser, FiGithub } from 'react-icons/fi';
 
 const Navbar = () => {
     const { user, logout } = useContext(AuthContext);
@@ -32,6 +32,9 @@ const Navbar = () => {
                                     <FiUser className="text-blue-600"/>
                                     <span className="text-sm font-medium text-blue-900">{user.username}</span>
                                 </div>
+                                <a href="https://github.com/adventureskid007-byte/Quantum-Drift-Engagement-Engine" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-gray-900 p-2 hover:bg-gray-100 rounded-full transition-all" title="View on GitHub">
+                                    <FiGithub className="h-5 w-5"/>
+                                </a>
                                 <button onClick={handleLogout} className="text-red-500 hover:text-red-700 flex items-center p-2 hover:bg-red-50 rounded-full transition-all">
                                     <FiLogOut className="h-5 w-5"/>
                                 </button>
@@ -39,6 +42,9 @@ const Navbar = () => {
                         ) : (
                             <>
                                 <Link to="/login" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">Login</Link>
+                                <a href="https://github.com/adventureskid007-byte/Quantum-Drift-Engagement-Engine" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-gray-900 p-2 hover:bg-gray-100 rounded-full transition-all" title="View on GitHub">
+                                    <FiGithub className="h-5 w-5"/>
+                                </a>
                                 <Link to="/register" className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium shadow hover:shadow-lg transition-all">Register</Link>
                             </>
                         )}
